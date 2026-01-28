@@ -31,6 +31,18 @@
 		hideInMenu: true,
 	},
 	{
+		path: '/bai-1',
+		name: 'Bai1',
+		component: './TienIch/Bai1',
+		icon: 'PlayCircleOutlined',
+	},
+	{
+		path: '/bai-2',
+		name: 'Bai2',
+		component: './TienIch/Bai2',
+		icon: 'CheckCircleOutlined',
+	},
+	{
 		path: '/random-user',
 		name: 'RandomUser',
 		component: './RandomUser',

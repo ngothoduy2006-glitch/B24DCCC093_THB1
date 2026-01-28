@@ -8,4 +8,6 @@ export default {
 
 	'menu.DanhMuc': 'Danh mục',
 	'menu.DanhMuc.ChucVu': 'Chức vụ',
+	'menu.Bai1': 'Bài 1 - Đoán số',
+	'menu.Bai2': 'Bài 2 - Todo List',
 };
